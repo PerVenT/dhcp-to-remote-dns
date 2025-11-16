@@ -125,3 +125,6 @@ echo -n "your-password" | base64
 
 This is a community module. For issues please create tickets in the [main repository]
 
+## License
+
+This project is licensed under GPL-3.0. See the [LICENSE](LICENSE) file for details.

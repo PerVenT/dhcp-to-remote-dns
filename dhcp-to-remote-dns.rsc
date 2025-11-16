@@ -6,7 +6,7 @@
 # provides: lease-script, order=30
 # requires RouterOS, version=7.15
 # 
-# License: MIT
+# License: GPL-3.0
 # Copyright (c) 2025 Dima V. Demianenko <dima.v.demianenko@gmail.com>
 # =========================================
 #              Script Logic
